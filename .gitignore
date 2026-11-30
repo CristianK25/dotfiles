@@ -1,0 +1,16 @@
+# Archivos de sistema y temporales
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+
+# Nunca versionar credenciales, secretos ni logs
+.env
+.env.*
+*.token
+*.key
+*.pem
+*.log
+oauth_creds.json
+google_accounts.json
